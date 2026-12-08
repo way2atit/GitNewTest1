@@ -7,6 +7,9 @@ public class AdminTest {
 	String address;    // 
 
 	String Comapny_name;
+
+
+	112212
 	
 
 }
