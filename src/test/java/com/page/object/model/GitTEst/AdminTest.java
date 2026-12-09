@@ -9,9 +9,5 @@ public class AdminTest {
 	String Comapny_name;
 
 
-	112212
-
-
-	475674657467546
 
 }
