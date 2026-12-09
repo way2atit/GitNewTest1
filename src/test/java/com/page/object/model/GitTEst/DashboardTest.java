@@ -4,6 +4,12 @@ public class DashboardTest {
 	
 	int i =10;
 	int j =10;
+	String name;
+	String address;
+	
+	public static void main(String[] args) {
+		
+	}
 	
 
 }
